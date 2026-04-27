@@ -99,22 +99,7 @@ export default function Home() {
             href={item.href}
             target="_blank"
             rel="noopener noreferrer"
-            style={{
-              display: "flex",
-              flexDirection: "column",
-              gap: "0.4rem",
-              padding: "1.25rem",
-              background: "var(--surface)",
-              border: "1px solid var(--border)",
-              borderRadius: 10,
-              transition: "border-color 0.15s",
-            }}
-            onMouseEnter={(e) =>
-              (e.currentTarget.style.borderColor = "var(--accent)")
-            }
-            onMouseLeave={(e) =>
-              (e.currentTarget.style.borderColor = "var(--border)")
-            }
+            className="card-link"
           >
             <span style={{ fontWeight: 600, fontSize: "0.95rem" }}>
               {item.label} →
